@@ -1,0 +1,3 @@
+{"match_id":"demo","player_id":"slot1","hero":"Ana","patch":"demo","time_s":0,"damage":0,"healing":0,"ult_pct":0}
+{"match_id":"demo","player_id":"slot1","hero":"Ana","patch":"demo","time_s":10,"damage":100,"healing":200,"ult_pct":12}
+{"match_id":"demo","player_id":"slot1","hero":"Ana","patch":"demo","time_s":20,"damage":180,"healing":400,"ult_pct":24}
