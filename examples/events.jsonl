@@ -1,0 +1,4 @@
+{"type":"snapshot","match_id":"demo","player_id":"friendly-1","hero":"Ana","patch":"demo","time_s":0,"damage":0,"healing":0,"ult_pct":0,"confidence":0.95}
+{"type":"snapshot","match_id":"demo","player_id":"friendly-1","hero":"Ana","patch":"demo","time_s":10,"damage":100,"healing":200,"ult_pct":12,"confidence":0.95}
+{"type":"ultimate_used","match_id":"demo","player_id":"friendly-1","hero":"Ana","patch":"demo","time_s":11}
+{"type":"snapshot","match_id":"demo","player_id":"friendly-1","hero":"Ana","patch":"demo","time_s":12,"damage":110,"healing":210,"ult_pct":1,"confidence":0.9}
